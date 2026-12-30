@@ -6,3 +6,8 @@
 
 ## About
 This repository contains my full stack internship work and tasks.
+
+## Internship Goals 
+- Learn Full stack development
+- Improve frontend and backend skills 
+- Build practical projects
